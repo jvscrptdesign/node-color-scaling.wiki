@@ -13,4 +13,4 @@
   * finish colorbar, node etc components
   * state management (redux / flux)
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/YPQ2F"><a href="//imgur.com/YPQ2F"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](//imgur.com/YPQ2F)
