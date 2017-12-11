@@ -9,7 +9,6 @@
 * TODO:
   * simplify the current architecture
   * lifecycle methods
-  * controlled components
   * finish colorbar, node etc components
   * state management (redux / flux)
   * add react bootstrap: https://react-bootstrap.github.io
