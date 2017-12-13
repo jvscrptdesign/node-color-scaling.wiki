@@ -13,6 +13,6 @@
   * state management (redux / flux)
   * add react bootstrap: https://react-bootstrap.github.io
   * scale more than 1 property
-  * shttps://github.com/vlad-ignatov/react-numeric-input
+  * https://github.com/vlad-ignatov/react-numeric-input
 
 ![](//imgur.com/YPQ2F)
